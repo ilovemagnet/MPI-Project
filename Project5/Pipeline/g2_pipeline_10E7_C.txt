@@ -1,0 +1,22 @@
+
+G1: 4 x 4 x 4 TORUS
+Number of processes: 64
+Message size: 10000000 doubles
+Chunk size: 16384 doubles
+Number of repetitions: 10
+
+Original My_Bcast()
+Verification errors: 0
+Average time: 0.236229026 seconds
+
+Chunked My_Bcast_Chunked()
+Verification errors: 0
+Average time: 0.264600115 seconds
+
+True Pipeline My_Bcast_TruePipeline()
+Verification errors: 0
+Average time: 0.261018742 seconds
+
+Built-in MPI_Bcast()
+Verification errors: 0
+Average time: 1.615095653 seconds
