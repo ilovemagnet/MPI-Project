@@ -1,0 +1,19 @@
+
+Chunked My_Bcast_Pipeline():
+Chunk size: 65536 doubles
+Verification errors: 0
+Average time: 0.025522140 seconds
+
+G1: 8 x 8 Torus
+Number of processes: 64
+Message size: 1000000 doubles
+Number of repetitions: 10
+
+Custom My_Bcast():
+Verification errors: 0
+Average time: 0.023835941 seconds
+
+Built-in MPI_Bcast():
+Verification errors: 0
+Average time: 0.018921505 seconds
+
