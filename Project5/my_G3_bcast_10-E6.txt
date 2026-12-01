@@ -1,0 +1,14 @@
+
+G3: 6D Hypercube
+Number of processes: 64
+Message size: 1000000 doubles
+Number of repetitions: 10
+
+Custom My_Bcast():
+Verification errors: 0
+Average time: 0.024286453 seconds
+
+Built-in MPI_Bcast():
+Verification errors: 0
+Average time: 0.025023335 seconds
+

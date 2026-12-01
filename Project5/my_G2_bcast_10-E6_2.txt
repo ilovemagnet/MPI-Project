@@ -1,0 +1,14 @@
+
+G2: 4 x 4 x 4 Torus
+Number of processes: 64
+Message size: 10000000 doubles
+Number of repetitions: 10
+
+Custom My_Bcast():
+Verification errors: 0
+Average time: 0.267491908 seconds
+
+Built-in MPI_Bcast():
+Verification errors: 0
+Average time: 0.214427855 seconds
+
